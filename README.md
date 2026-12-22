@@ -78,6 +78,13 @@ uv run ruff check . && uv run pytest
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Releasing
+
+1. Move the `[Unreleased]` entries in `CHANGELOG.md` into a new `## [X.Y.Z] - YYYY-MM-DD` section, and copy the change to `documentation/docs/changelog.md`.
+2. Tag the release and push the tag: `git tag vX.Y.Z && git push origin vX.Y.Z`.
+3. The GitHub Release workflow creates a **draft** release whose notes are that CHANGELOG section (it fails if the section is missing).
+4. Publish the draft on the Releases page; that starts the PyPI publish workflow.
+
 ## License
 
 MIT. See [LICENSE](LICENSE). Conference data comes from [WikiCFP](http://www.wikicfp.com); rankings come from the [CORE portal](https://portal.core.edu.au/conf-ranks/).

@@ -59,8 +59,9 @@ representative at an online or offline event.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement at
-**me@dipankar.name**.
+reported to the community leaders responsible for enforcement by
+[opening an issue](https://github.com/dipankar/wikicfp-cli/issues/new) in this
+repository; if the report is sensitive, ask there for a private channel.
 
 All complaints will be reviewed and investigated promptly and fairly.
 
