@@ -15,7 +15,7 @@ If you discover a security vulnerability in WikiCFP Scanner, please report it re
 
 **Please do not open a public issue for security vulnerabilities.**
 
-Instead, please send an email to **me@dipankar.name** with the following details:
+Instead, please report it privately through GitHub: **[Report a vulnerability](https://github.com/dipankar/wikicfp-cli/security/advisories/new)** (Security tab → "Report a vulnerability"), with the following details:
 
 - A description of the vulnerability
 - Steps to reproduce the issue

@@ -5,6 +5,14 @@ All notable changes to WikiCFP Scanner will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+
+- CORE rankings are looked up by the exact conference name after normalization
+  (case, punctuation, a leading "The"/"Annual" and a trailing year are ignored);
+  a partial name no longer matches a different conference's tier.
+
 ## [0.2.0] - Unreleased
 
 ### Fixed
