@@ -6,7 +6,7 @@ abstract: "Command-line tool that finds upcoming WikiCFP conferences for a resea
 authors:
   - family-names: Sarkar
     given-names: Dipankar
-    email: me@dipankar.name
+    email: 25072+dipankar@users.noreply.github.com
 repository-code: "https://github.com/dipankar/wikicfp-cli"
 documentation: "https://github.com/dipankar/wikicfp-cli/tree/main/documentation/docs"
 license: MIT
